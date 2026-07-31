@@ -14,19 +14,12 @@ if not MISTRAL_API_KEY:
 if not TAVILY_API_KEY:
     raise ValueError("TAVILY_API_KEY not found in .env")
 
-
-# INITIALIZE CLIENTS
-
-
 llm = ChatMistralAI(
     model="mistral-large-latest",
     temperature=0.1
 )
 
 search_client = TavilyClient(api_key=TAVILY_API_KEY)
-
-
-# MODE SELECTION
 
 
 print("\n========== BUSINESS INFORMATION CHATBOT ==========")
