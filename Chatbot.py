@@ -3,9 +3,6 @@ from tavily import TavilyClient
 from dotenv import load_dotenv
 import os
 
-
-# LOAD ENVIRONMENT VARIABLES
-
 load_dotenv()
 
 MISTRAL_API_KEY = os.getenv("MISTRAL_API_KEY")
